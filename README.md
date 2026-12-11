@@ -1,5 +1,5 @@
-👋 Hi, I’m @shudhanshu mishra<br>
- 👀 I’m interested in Frontend Development<br
+👋 Hi, I’m shudhanshu mishra<br>
+ 👀 I’m interested in Frontend Development
 I’m currently learning Modern JavaScript frameworks (React.js),Responsive design principles,CSS preprocessors (SASS/SCSS),Web accessibility standards,Version control with Git<br>💞️ I’m looking to collaborate on Frontend projects that solve real-world problems,Open source web applications,UI/UX improvement initiatives,Responsive web design projects<br>📫 How to reach me on Email: shudhanshu.webdev23@gmail.com, LinkedIn: www.linkedin.com/in/shudhanshu-mishra-68574424b<br>😄 Pronouns: He/Him (or your preferred pronouns)<br>⚡ Fun fact: I can transform coffee into code! Also, I enjoy experimenting with new CSS tricks in my spare time.
 
 
